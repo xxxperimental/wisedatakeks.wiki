@@ -1,4 +1,4 @@
-# Resources that I've used to learn throughout this project
+## Resources I've used to learn throughout this project
 
 1. NodeJS, ReactJS, MySQL Youtube Tutorial by Covalence
 https://www.youtube.com/watch?v=kHmbg4Z7Ihw
