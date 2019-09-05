@@ -6,6 +6,8 @@
 
 3. Web UI does not look straight out of the 90s
 
+4. Has fully functionality without an internet connection
+
 ### Feature Requirements
 1. Easily add new and checkout items
 
